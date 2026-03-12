@@ -207,21 +207,6 @@ Terraform will now create infrastructure on GCP.
 
 ---
 
-# Infrastructure Created
-
-The deployment creates the following resources:
-
-    | Resource | Purpose |
-    |--------|--------|
-    | VPC Network | Private network for infrastructure |
-    | Subnet | IP range for VM instances |
-    | Firewall Rule | Allow HTTP traffic |
-    | Instance Template | Blueprint for VM creation |
-    | Managed Instance Group | Auto-scaling VM group |
-    | Autoscaler | Dynamic scaling based on CPU |
-
----
-
 # Verify Deployment
 
 List VM instances
